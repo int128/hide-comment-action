@@ -25,4 +25,4 @@ jobs:
       - run: corepack enable
       - run: pnpm i
       - run: pnpm build
-      - uses: int128/release-typescript-action@fea360ad58b61c9770602487aacc4358e232e14a # v1.89.0
+      - uses: int128/release-typescript-action@14dd9749b00fb1eaa59f3284fa7391a77f70de10 # v1.91.0
